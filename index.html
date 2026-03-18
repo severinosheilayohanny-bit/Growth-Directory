@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth Directory | Conexiones de Éxito</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Growth Directory</h1>
+        <p class="subtitle">Conecta con colegas y colaboradores para tu próximo nivel.</p>
+        
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Buscar por nombre...">
+            <button id="load-btn">Cargar Usuarios</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="loader" class="loader hidden"></div>
+        
+        <section id="user-grid" class="user-grid">
+            <div class="empty-state">Haz clic en "Cargar Usuarios" para iniciar tu red de contactos.</div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

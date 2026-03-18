@@ -1,0 +1,121 @@
+/* Aqui pongo las variables para mantener consistencia en mi diseño */
+:root {
+    --primary-purple: #6a1b9a;
+    --light-purple: #e1bee7;
+    --dark-purple: #4a148c;
+    --accent-purple: #300f42;
+    --white: #ffffff;
+    --black: #1a1a1a;
+    --gray: #f4f4f9;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--gray);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, var(--dark-purple), var(--primary-purple));
+    color: var(--white);
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-purple);
+}
+
+h1 { font-weight: 600; letter-spacing: 1px; margin-bottom: 0.5rem; }
+.subtitle { font-weight: 300; opacity: 0.9; margin-bottom: 2rem; }
+
+/* Esta es la sección de controles de búsqueda y el botón */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    width: 300px;
+    outline: none;
+    box-shadow: var(--shadow);
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background-color: var(--black);
+    color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--accent-purple);
+    transform: translateY(-2px);
+}
+
+/* Aqui veremos la parte del Grid Layout */
+.user-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Aqui veremos la parte de las Tarjetas o Cards */
+.card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+    border-top: 4px solid var(--primary-purple);
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card h3 { color: var(--dark-purple); margin-bottom: 10px; }
+.card p { font-size: 0.9rem; margin-bottom: 5px; color: #555; }
+.card .tag { 
+    display: inline-block;
+    background: var(--light-purple);
+    color: var(--dark-purple);
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Esta es la sección del Loader */
+.loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid var(--light-purple);
+    border-top: 5px solid var(--primary-purple);
+    border-radius: 50%;
+    margin: 50px auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.hidden { display: none; }
+.empty-state { text-align: center; grid-column: 1 / -1; color: #888; margin-top: 50px; }
