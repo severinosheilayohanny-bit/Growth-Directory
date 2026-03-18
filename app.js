@@ -94,5 +94,5 @@ entradaBusqueda.addEventListener('input', (evento) => {
     dibujarTarjetas(filtrados);
 });
 
-// Finalmente, asigno la función de carga al clic del botón principal.
+// IMPORTANTISIMO, le asigno la función de carga al clic del botón principal.
 botonCargar.addEventListener('click', obtenerUsuarios);
